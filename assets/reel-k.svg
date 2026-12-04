@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="440" height="140" viewBox="0 0 440 140" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
-<style>text{fill:#d97757}.d{fill:#8a4a35}.c{animation:b 1.2s steps(1) infinite}@keyframes b{50%{opacity:0}}</style>
+<style>text{fill:#d97757}.d{fill:#a8664d}.c{animation:b 1.2s steps(1) infinite}@keyframes b{50%{opacity:0}}</style>
 <rect width="440" height="140" rx="12" fill="#0c0a09"/><rect x=".5" y=".5" width="439" height="139" rx="11.5" fill="none" stroke="#8a4a35" stroke-opacity=".6"/>
 <text x="22" y="34" class="d" font-size="13">~ $ cd</text>
 <text x="22" y="66" font-size="24" font-weight="800">reel-baukasten/</text>
-<text x="22" y="94" font-size="14">KI-clips rein, fertige folge raus</text>
-<text x="22" y="120" class="d" font-size="12">schnitt · ton · whisper · titelkarten</text>
+<text x="22" y="94" font-size="15">KI-clips rein, fertige folge raus</text>
+<text x="22" y="120" class="d" font-size="13">schnitt · ton · whisper · titelkarten</text>
 <text x="414" y="120" text-anchor="end" font-size="14" class="c">█</text>
 </svg>

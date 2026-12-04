@@ -1,14 +1,14 @@
 <p align="center">
-  <img src="assets/hero-o.svg" alt="just claude-ing something" width="100%">
+  <img src="assets/hero-k.svg" alt="just claude-ing something" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://github.com/samet-cinar/burner-showcase"><img src="assets/burner-o.svg" width="49%"></a>
-  <a href="https://github.com/samet-cinar/reel-baukasten"><img src="assets/reel-o.svg" width="49%"></a>
-  <a href="https://github.com/samet-cinar/video-analyse"><img src="assets/video-o.svg" width="49%"></a>
-  <a href="https://github.com/samet-cinar/volu"><img src="assets/volu-o.svg" width="49%"></a>
-  <a href="https://github.com/samet-cinar/web-pruefstand"><img src="assets/web-o.svg" width="49%"></a>
-  <a href="https://github.com/samet-cinar/webseiten"><img src="assets/seiten-o.svg" width="49%"></a>
+  <a href="https://github.com/samet-cinar/burner-showcase"><img src="assets/burner-k.svg" width="49%"></a>
+  <a href="https://github.com/samet-cinar/reel-baukasten"><img src="assets/reel-k.svg" width="49%"></a>
+  <a href="https://github.com/samet-cinar/video-analyse"><img src="assets/video-k.svg" width="49%"></a>
+  <a href="https://github.com/samet-cinar/volu"><img src="assets/volu-k.svg" width="49%"></a>
+  <a href="https://github.com/samet-cinar/web-pruefstand"><img src="assets/web-k.svg" width="49%"></a>
+  <a href="https://github.com/samet-cinar/webseiten"><img src="assets/seiten-k.svg" width="49%"></a>
 </p>
 
 <p align="center">

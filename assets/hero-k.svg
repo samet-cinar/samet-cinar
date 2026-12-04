@@ -5,7 +5,7 @@
  <filter id="f"><feGaussianBlur stdDeviation="1.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
 <style>
- text{fill:#d97757;font-size:17px} .dim{fill:#8a4a35} .big{font-size:40px;font-weight:800;letter-spacing:-.5px}
+ text{fill:#d97757;font-size:18px} .dim{fill:#a8664d} .big{font-size:40px;font-weight:800;letter-spacing:-.5px}
  .l{opacity:0;animation:in .05s forwards}
  .type{clip-path:inset(0 100% 0 0);animation:type .9s steps(26) forwards}
  @keyframes in{to{opacity:1}} @keyframes type{to{clip-path:inset(0 0 0 0)}}
@@ -19,7 +19,7 @@
 <line x1="0" y1="44" x2="900" y2="44" stroke="#8a4a35" stroke-opacity=".4"/>
 <text x="24" y="28" class="dim" style="font-size:13px">● ● ●</text>
 <text x="450" y="28" text-anchor="middle" class="dim" style="font-size:13px">samet-cinar — zsh — 80×24</text>
-<g class="scr" filter="url(#f)" transform="translate(32,88)">
+<g transform="translate(32,88)">
  <text class="type" style="animation-delay:.3s"><tspan class="dim">~ $</tspan> whoami</text>
  <text y="30" class="l" style="animation-delay:1.3s">samet-cinar</text>
  <text y="72" class="type" style="animation-delay:1.8s"><tspan class="dim">~ $</tspan> cat status.txt</text>
@@ -29,6 +29,6 @@
  <text y="226" class="l" style="animation-delay:4.6s">web-pruefstand/  webseiten/  <tspan class="dim">+ 47 seiten, 5.000+ tests</tspan></text>
  <text y="268" class="l" style="animation-delay:5.2s"><tspan class="dim">~ $</tspan> <tspan class="c">█</tspan></text>
 </g>
-<rect width="900" height="400" rx="14" fill="url(#glow)"/>
-<rect width="900" height="400" rx="14" fill="url(#scan)"/>
+
+
 </svg>
