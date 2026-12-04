@@ -12,7 +12,6 @@ ich gebe die Richtung vor, lasse bauen und prüfe jedes Ergebnis mit Tests und M
 |---|---|---|
 | **[BURNER](https://github.com/samet-cinar/burner-showcase)** | Video-Plattform, bei der jeder Clip handelbar ist. Web, API, Worker, Indexer, Handy-App · 900+ Commits · 5.000+ Tests | live |
 | **[VOLU](https://github.com/samet-cinar/volu)** | Begehbare 3D-Räume im Browser, komplett auf der Grafikkarte des Besuchers gerechnet · WebGPU · 250.000 Splats bei 278 fps | Phase 0 |
-| **[LaunchForge](https://github.com/samet-cinar/launchforge)** | KI-Pipeline: Idee → Name, Texte, Logo (Claude + Higgsfield) → geprüfter Start · Next.js, Postgres, Playwright | Slice 1 |
 
 ### Womit ich arbeite
 
