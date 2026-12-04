@@ -1,12 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="440" height="150" viewBox="0 0 440 150" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
-<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#3fb950" stop-opacity=".25"/><stop offset=".6" stop-color="#0d1117" stop-opacity="0"/></linearGradient></defs>
-<style>.s{animation:p 3s ease-in-out infinite}@keyframes p{50%{opacity:.35}}</style>
-<rect width="440" height="150" rx="14" fill="#0d1117"/><rect width="440" height="150" rx="14" fill="url(#g)"/>
-<rect x=".5" y=".5" width="439" height="149" rx="13.5" fill="none" stroke="#30363d"/>
-<rect x="0" y="20" width="4" height="40" rx="2" fill="#3fb950"/>
-<circle class="s" cx="412" cy="30" r="5" fill="#3fb950"/>
-<text x="24" y="48" fill="#e6edf3" font-size="26" font-weight="800">video-analyse</text>
-<text x="24" y="80" fill="#c9d1d9" font-size="15">schaut videos an wie ein cutter</text>
-<text x="24" y="122" fill="#7d8590" font-size="13">schnitte · kamera · beat · hook-check</text>
-<text x="416" y="122" text-anchor="end" fill="#3fb950" font-size="12">● Python</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="140" viewBox="0 0 440 140" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
+<style>text{fill:#d97757}.d{fill:#8a4a35}.c{animation:b 1.2s steps(1) infinite}@keyframes b{50%{opacity:0}}</style>
+<rect width="440" height="140" rx="12" fill="#0c0a09"/><rect x=".5" y=".5" width="439" height="139" rx="11.5" fill="none" stroke="#8a4a35" stroke-opacity=".6"/>
+<text x="22" y="34" class="d" font-size="13">~ $ cd</text>
+<text x="22" y="66" font-size="24" font-weight="800">video-analyse/</text>
+<text x="22" y="94" font-size="14">schaut videos an wie ein cutter</text>
+<text x="22" y="120" class="d" font-size="12">schnitte · kamera · beat · hook-check</text>
+<text x="414" y="120" text-anchor="end" font-size="14" class="c">█</text>
 </svg>

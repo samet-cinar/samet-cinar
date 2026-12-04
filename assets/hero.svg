@@ -1,44 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="400" viewBox="0 0 900 400" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
 <defs>
- <linearGradient id="rand" x1="0" y1="0" x2="1" y2="1">
-  <stop offset="0" stop-color="#d97757"><animate attributeName="stop-color" values="#d97757;#3fb950;#58a6ff;#d97757" dur="6s" repeatCount="indefinite"/></stop>
-  <stop offset="1" stop-color="#58a6ff"><animate attributeName="stop-color" values="#58a6ff;#d97757;#3fb950;#58a6ff" dur="6s" repeatCount="indefinite"/></stop>
- </linearGradient>
- <radialGradient id="glow" cx="50%" cy="0%" r="80%"><stop offset="0" stop-color="#d97757" stop-opacity=".22"/><stop offset="1" stop-color="#0d1117" stop-opacity="0"/></radialGradient>
- <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#161b22" stroke-width="1"/></pattern>
+ <radialGradient id="glow" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#d97757" stop-opacity=".10"/><stop offset="1" stop-color="#0c0a09" stop-opacity="0"/></radialGradient>
+ <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#000" opacity=".22"/></pattern>
+ <filter id="f"><feGaussianBlur stdDeviation="1.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
 <style>
- .t{fill:#e6edf3;font-size:17px}.d{fill:#7d8590}.g{fill:#3fb950}.o{fill:#d97757}.b{fill:#58a6ff}
- .big{font-size:46px;font-weight:800;letter-spacing:-1px;fill:#e6edf3}
- .l{opacity:0;animation:in .25s ease-out forwards}
- .type{clip-path:inset(0 100% 0 0);animation:type 1s steps(30) forwards}
- @keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
- @keyframes type{to{clip-path:inset(0 0 0 0)}}
- @keyframes spin{to{transform:rotate(360deg)}}
- @keyframes blink{50%{opacity:0}}
- @keyframes bar{from{width:0}to{width:var(--w)}}
- .sp{transform-origin:50% 50%;transform-box:fill-box;animation:spin 2.4s linear infinite}
- .c{animation:blink 1s steps(1) infinite}
- .bar{animation:bar 1.4s cubic-bezier(.2,.8,.2,1) forwards;width:0}
+ text{fill:#d97757;font-size:17px} .dim{fill:#8a4a35} .big{font-size:40px;font-weight:800;letter-spacing:-.5px}
+ .l{opacity:0;animation:in .05s forwards}
+ .type{clip-path:inset(0 100% 0 0);animation:type .9s steps(26) forwards}
+ @keyframes in{to{opacity:1}} @keyframes type{to{clip-path:inset(0 0 0 0)}}
+ @keyframes blink{50%{opacity:0}} @keyframes spin{to{transform:rotate(360deg)}}
+ @keyframes flick{0%,100%{opacity:1}50%{opacity:.93}}
+ .c{animation:blink 1s steps(1) infinite} .sp{transform-origin:50% 50%;transform-box:fill-box;animation:spin 3s linear infinite}
+ .scr{animation:flick 4s infinite}
 </style>
-<rect width="900" height="420" rx="16" fill="#0d1117"/>
-<rect width="900" height="420" rx="16" fill="url(#grid)"/>
-<rect width="900" height="420" rx="16" fill="url(#glow)"/>
-<rect x="1" y="1" width="898" height="418" rx="15" fill="none" stroke="url(#rand)" stroke-width="2"/>
-<circle cx="28" cy="26" r="6" fill="#ff5f57"/><circle cx="48" cy="26" r="6" fill="#febc2e"/><circle cx="68" cy="26" r="6" fill="#28c840"/>
-<text x="450" y="31" text-anchor="middle" class="t d" style="font-size:14px">claude — ~/werkstatt</text>
-<g transform="translate(36,96)">
- <text class="big type" style="animation-delay:.2s">just claude-ing<tspan class="o"> something</tspan></text>
- <text y="34" class="t d l" style="animation-delay:1.3s">ideen rein · produkte raus · alles gemessen</text>
- <g transform="translate(0,82)">
-  <text class="t l" style="animation-delay:1.8s"><tspan class="o">&gt;</tspan> bau eine video-pipeline, teste alles, stell es live</text>
-  <g class="l" style="animation-delay:2.4s"><text x="0" y="34" class="t o sp" style="font-size:20px">✻</text><text x="26" y="34" class="t d">denkt nach…</text></g>
-  <text y="68" class="t l" style="animation-delay:3.0s"><tspan class="g">✓</tspan> 5.000+ tests bestanden <tspan class="d">· web · api · worker · indexer</tspan></text>
-  <text y="96" class="t l" style="animation-delay:3.5s"><tspan class="g">✓</tspan> 47 webseiten ausgeliefert <tspan class="d">· keine vorlage zweimal</tspan></text>
-  <text y="124" class="t l" style="animation-delay:4.0s"><tspan class="g">✓</tspan> reel gerendert <tspan class="d">· 1080×1920 · −14 LUFS · untertitel ok</tspan></text>
-  <text y="152" class="t l" style="animation-delay:4.5s"><tspan class="g">✓</tspan> live <tspan class="b">burner.run</tspan> <tspan class="d">· smoke 18/18</tspan></text>
-  <g class="l" style="animation-delay:5.0s"><rect x="0" y="172" width="560" height="6" rx="3" fill="#21262d"/><rect class="bar" x="0" y="172" height="6" rx="3" fill="url(#rand)" style="--w:560px;animation-delay:5.0s"/></g>
-  <text y="210" class="t l" style="animation-delay:6.4s"><tspan class="o">&gt;</tspan> <tspan class="c">▍</tspan></text>
- </g>
+<rect width="900" height="400" rx="14" fill="#0c0a09"/>
+<rect x=".5" y=".5" width="899" height="399" rx="13.5" fill="none" stroke="#8a4a35" stroke-opacity=".6"/>
+<line x1="0" y1="44" x2="900" y2="44" stroke="#8a4a35" stroke-opacity=".4"/>
+<text x="24" y="28" class="dim" style="font-size:13px">● ● ●</text>
+<text x="450" y="28" text-anchor="middle" class="dim" style="font-size:13px">samet-cinar — zsh — 80×24</text>
+<g class="scr" filter="url(#f)" transform="translate(32,88)">
+ <text class="type" style="animation-delay:.3s"><tspan class="dim">~ $</tspan> whoami</text>
+ <text y="30" class="l" style="animation-delay:1.3s">samet-cinar</text>
+ <text y="72" class="type" style="animation-delay:1.8s"><tspan class="dim">~ $</tspan> cat status.txt</text>
+ <text y="122" class="l big" style="animation-delay:2.8s">just claude-ing something<tspan class="sp" dx="10">✻</tspan></text>
+ <text y="170" class="type" style="animation-delay:3.4s"><tspan class="dim">~ $</tspan> ls ~/gebaut</text>
+ <text y="200" class="l" style="animation-delay:4.4s">burner/  reel-baukasten/  video-analyse/  volu/</text>
+ <text y="226" class="l" style="animation-delay:4.6s">web-pruefstand/  webseiten/  <tspan class="dim">+ 47 seiten, 5.000+ tests</tspan></text>
+ <text y="268" class="l" style="animation-delay:5.2s"><tspan class="dim">~ $</tspan> <tspan class="c">█</tspan></text>
 </g>
+<rect width="900" height="400" rx="14" fill="url(#glow)"/>
+<rect width="900" height="400" rx="14" fill="url(#scan)"/>
 </svg>
